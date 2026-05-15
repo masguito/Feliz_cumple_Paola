@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Feliz Cumpleaños Paola Selene!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <source src="https://cdn.pixabay.com/download/audio/2022/01/21/audio_31743c58bb.mp3?filename=magical-fairy-tale-114664.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <div id="particles-container"></div>
+    <div id="fireworks-container"></div>
+
+    <!-- Intro Screen -->
+    <div id="intro-screen" class="intro-screen">
+        <div class="intro-content">
+            <img src="belle.png" alt="Bella" class="intro-belle">
+            <div class="intro-text">
+                <h2>¡Hola! Soy Bella...</h2>
+                <p>Acompáñame a una celebración muy especial llena de magia y encanto.</p>
+            </div>
+            <button id="start-btn" class="start-btn">✨ Entrar al Castillo ✨</button>
+        </div>
+    </div>
+
+    <div class="card-container" id="card-container" style="opacity: 0; pointer-events: none;">
+        <!-- Envelope/Cover -->
+        <div class="cover" id="cover">
+            <div class="rose-icon">🌹</div>
+            <h1>Para mi princesa favorita...</h1>
+            <p class="click-instruction">Haz clic en la carta para abrir la magia</p>
+        </div>
+
+        <!-- Inside Card -->
+        <div class="inside" id="inside">
+            <div class="belle-image-container">
+                <img src="belle.png" alt="Princesa Bella" class="belle-image">
+                <div class="glow-effect"></div>
+            </div>
+            
+            <div class="card-content">
+                <h1 class="title">¡Felices 9 Años!</h1>
+                <h2 class="name">Paola Selene</h2>
+                
+                <div class="details">
+                    <p class="message">Estás invitada a un cumpleaños de cuento de hadas.</p>
+                    
+                    <div class="info-box">
+                        <div class="info-item">
+                            <span class="icon">📅</span>
+                            <span class="text">15 de Mayo</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">⏰</span>
+                            <span class="text">11:00 AM</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="icon">🏫</span>
+                            <span class="text">Salón Tercero B</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Animated CSS Candle -->
+                <div class="candle-wrapper">
+                    <div class="candle">
+                        <div class="flame"></div>
+                        <div class="wick"></div>
+                        <div class="wax"></div>
+                    </div>
+                    <div class="sparkles-container"></div>
+                </div>
+                
+                <p class="footer-msg">¡Pide un deseo mágico!</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
